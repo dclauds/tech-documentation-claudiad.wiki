@@ -12,4 +12,12 @@ You can use the Calculator to:
 ### Example
 ![iPhone Calculator app](https://github.com/dclauds/tech-documentation-claudiad/blob/main/calculator%20app.jpeg)
 
-
+1. Target audience will be an end-user with no previous experience using a calculator.
+2. Information needs are for the user to understand the basic functions of the calculator app, how to access it & how to use it.
+3. The style will be following the company style guide, and will use a friendly, informal language.
+4. Deliverable will be an **end-user guide** deliverable in **HTML output format** to make it easy to find on the internet.
+5. The tool I will be using is GitHub Wiki, a simple tool for writing and sharing my content (shareable using a simple link to the doc).
+6. Content Structure will be in the following way:
+> 1. _Features Overview_- what can you do with this application
+> 2. _Tasks (arithmetic operations in the following order)_- how to add, subtract, multiply, and divide numbers
+> 3. _Examples_- instructional videos of someone using the different functions.
