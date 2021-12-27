@@ -1,3 +1,5 @@
+## Concept
+What are the features of the Calculator application?
 ### Summary
 Here you will find the features provided by the Calculator application on an iPhone.
 ### Detailed Overview
@@ -7,6 +9,7 @@ You can use the Calculator to:
 * Multiply numbers
 * Divide numbers
 * Calculate percentages
-
 ### Example
-_In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept._
+![iPhone Calculator app](https://github.com/dclauds/tech-documentation-claudiad/blob/main/calculator%20app.jpeg)
+
+
