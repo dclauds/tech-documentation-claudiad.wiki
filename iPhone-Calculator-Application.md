@@ -10,7 +10,7 @@ You can use the Calculator to:
 * Divide numbers
 * Calculate percentages
 ### Example
-![iPhone Calculator app](https://github.com/dclauds/tech-documentation-claudiad/blob/main/calculator%20app.jpeg)
+![iPhone Calculator app](https://github.com/dclauds/tech-documentation-claudiad/blob/main/iphonecalc.jpeg)
 
 1. Target audience will be an end-user with no previous experience using a calculator.
 2. Information needs are for the user to understand the basic functions of the calculator app, how to access it & how to use it.
