@@ -16,7 +16,10 @@ This is a step-by-step guide for getting started with the iPhone calculator appl
 1. Tap the screen or the home button to wake your iPhone up.
 
 2. Swipe down with one finger from the top of the screen to reveal an iPhone shortcut to certain apps.
-> This page may have several apps available. The calculator app will look like this
+> This page may have several apps available. The calculator app will look like this:
+
+![calc app shortcut](https://github.com/dclauds/tech-documentation-claudiad/blob/main/iphonecalc.jpeg)
+
 ### Example
 ![iPhone Calculator app](https://github.com/dclauds/tech-documentation-claudiad/blob/main/iphonecalc.jpeg)
 
