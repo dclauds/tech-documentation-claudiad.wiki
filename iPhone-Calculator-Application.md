@@ -21,8 +21,44 @@ This is a step-by-step guide for getting started with the iPhone calculator appl
 > ![calc app shortcut](https://github.com/dclauds/tech-documentation-claudiad/blob/main/calcappshortcut.jpg)
 
 3. Open the app by tapping on it.
-> In addition to numbers 0 through 9, these are the buttons you will see:
-><p> ![iPhone Calculator app](https://github.com/dclauds/tech-documentation-claudiad/blob/main/clear.jpg) &nbsp; &nbsp; &nbsp; +/- &nbsp; &nbsp; &nbsp; % &nbsp; &nbsp; &nbsp; $6 \div 3 = 2$ <p>  
+ In addition to numbers 0 through 9, these are the buttons you will see:
+> ![iPhone Calculator app](https://github.com/dclauds/tech-documentation-claudiad/blob/main/clear.jpg)
+
+This is a "clear" function, that will allow you to erase any numbers or equations that you have inputted into the calculator.
+
+> ![iPhone Calculator app](https://github.com/dclauds/tech-documentation-claudiad/blob/main/pos:neg.jpg)
+
+This is for inputting or reversing a negative number on the calculator.
+
+> ![iPhone Calculator app](https://github.com/dclauds/tech-documentation-claudiad/blob/main/percent.jpg)
+
+This will divide any number by 100 to turn it into a percent.
+
+> ![iPhone Calculator app](https://github.com/dclauds/tech-documentation-claudiad/blob/main/divide.jpg)
+
+This will divide a number by a more recently inputted number. This function may be used more than once.
+
+> ![iPhone Calculator app](https://github.com/dclauds/tech-documentation-claudiad/blob/main/multiply.jpg)
+
+This is used the exact same way as the divide button, but will multiply one number by another.
+
+> ![iPhone Calculator app](https://github.com/dclauds/tech-documentation-claudiad/blob/main/minus.jpg)
+
+This will subtract a number from a number inputted before it.
+
+> ![iPhone Calculator app](https://github.com/dclauds/tech-documentation-claudiad/blob/main/plus.jpg)
+
+This is used the same way as the previous three functions, and will allow you to add numbers together.
+
+> ![iPhone Calculator app](https://github.com/dclauds/tech-documentation-claudiad/blob/main/equal.jpg)
+
+This will give you a solution for what you have inputted into the calculator. 
+
+> ![iPhone Calculator app](https://github.com/dclauds/tech-documentation-claudiad/blob/main/decimal.jpg)
+
+This will input a decimal point.
+
+These buttons allow you to utilize the calculator app to solve basic mathematical equations.
 
 ### Example
 ![iPhone Calculator app](https://github.com/dclauds/tech-documentation-claudiad/blob/main/iphonecalc.jpeg)
