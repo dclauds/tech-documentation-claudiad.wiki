@@ -22,7 +22,7 @@ This is a step-by-step guide for getting started with the iPhone calculator appl
 
 3. Open the app by tapping on it.
 > In addition to numbers 0 through 9, these are the buttons you will see:
-> AC<space><space><space>+/-    %    
+> AC &nbsp; &nbsp; &nbsp; &nbsp; +/-    %    
 
 ### Example
 ![iPhone Calculator app](https://github.com/dclauds/tech-documentation-claudiad/blob/main/iphonecalc.jpeg)
