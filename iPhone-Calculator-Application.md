@@ -18,7 +18,11 @@ This is a step-by-step guide for getting started with the iPhone calculator appl
 2. Swipe down with one finger from the top of the screen to reveal an iPhone shortcut to certain apps.
 > This page may have several apps available. The calculator app will look like this:
 
-![calc app shortcut](https://github.com/dclauds/tech-documentation-claudiad/blob/main/calcappshortcut.jpg)
+> ![calc app shortcut](https://github.com/dclauds/tech-documentation-claudiad/blob/main/calcappshortcut.jpg)
+
+3. Open the app by tapping on it.
+> In addition to numbers 0 through 9, these are the buttons you will see:
+> AC    +/-    %    
 
 ### Example
 ![iPhone Calculator app](https://github.com/dclauds/tech-documentation-claudiad/blob/main/iphonecalc.jpeg)
