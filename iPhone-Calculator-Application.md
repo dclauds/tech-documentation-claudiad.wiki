@@ -1,5 +1,5 @@
 ## Concept
-What are the features of the Calculator application?
+What are the features of the Calculator application, and how do I use them?
 ### Summary
 Here you will find the features provided by the Calculator application on an iPhone.
 ### Detailed Overview
